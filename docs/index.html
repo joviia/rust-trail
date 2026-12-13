@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>探索项目 · RustTrail</title>
+<meta name="description" content="从开源项目开始学 Rust。筛选实战项目，生成分阶段路线，记录每一次练习。">
+<link rel="icon" type="image/svg+xml" href="crab.svg">
+<link rel="preload" href="mountains.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap topbar" id="header"></div></header>
+<div id="warning" role="alert" hidden>浏览器无法保存进度。请在离开前通过「学习进度」导出备份。</div>
+<main class="wrap" id="main"></main>
+<footer class="wrap"><span>RustTrail</span><span>项目参考 <a href="https://github.com/rust-unofficial/awesome-rust" target="_blank" rel="noopener noreferrer">Awesome Rust</a> 与相关开源仓库</span></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="restore" accept=".json,application/json" hidden>
+<noscript>请开启 JavaScript 以使用项目筛选、学习路线和进度保存功能。</noscript>
+</body></html>
